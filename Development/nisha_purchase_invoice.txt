@@ -1,0 +1,6 @@
+=========== PURCHASE INVOICE ===========
+Supplier Name: nisha
+Medicine Name: ORS Sachet
+Quantity: 5
+Total Cost: Rs 75
+Date: 2026-05-17 14:41:11.525738

@@ -1,0 +1,6 @@
+=========== PURCHASE INVOICE ===========
+Supplier Name: apsana
+Medicine Name: Amoxicillin 500mg
+Quantity: 5
+Total Cost: Rs 50
+Date: 2026-05-10 14:25:37.535716

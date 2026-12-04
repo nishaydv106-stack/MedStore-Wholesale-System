@@ -1,0 +1,6 @@
+=========== PURCHASE INVOICE ===========
+Supplier Name: pretii
+Medicine Name: Insulin Injection
+Quantity: 10
+Total Cost: Rs 1500
+Date: 2026-05-17 14:31:03.292170
